@@ -24,7 +24,15 @@
     },
     "category": "Astro template",
     "description": "An Astro website template for AI agent startups with pages for workflows, pricing, blog content, waitlists, and customer conversion.",
-    "url": "https://parley.startfrom.co"
+    "url": "https://parley.startfrom.co",
+    "image": "https://parley.startfrom.co/assets/og-image.jpg",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://startfrom.co/templates/parley",
+      "price": "0.00",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock"
+    }
   },
   {
     "@context": "https://schema.org",
